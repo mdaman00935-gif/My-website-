@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NAME | Interior & Exterior Expert</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #ffffff;
+            --text: #1a1a1a;
+            --accent: #b5a48b;
+            --light-grey: #f4f4f2;
+        }
+        * { box-sizing: border-box; }
+        body { margin: 0; font-family: 'Inter', sans-serif; color: var(--text); background: var(--bg); line-height: 1.6; }
+        
+        /* Navigation */
+        nav { padding: 30px 10%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; background: white; z-index: 100; border-bottom: 1px solid #eee; }
+        .logo { font-family: 'Playfair Display', serif; font-size: 1.5rem; font-weight: 700; letter-spacing: 4px; text-transform: uppercase; }
+        .nav-links a { text-decoration: none; color: var(--text); font-size: 0.8rem; letter-spacing: 2px; margin-left: 30px; text-transform: uppercase; }
+
+        /* Hero */
+        .hero { height: 80vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; background: var(--light-grey); padding: 0 10%; }
+        .hero h1 { font-family: 'Playfair Display', serif; font-size: clamp(2.5rem, 8vw, 5rem); margin: 0; font-weight: 400; }
+        .hero p { font-size: 1rem; letter-spacing: 4px; color: var(--accent); text-transform: uppercase; margin-top: 10px; }
+
+        /* Section Styling */
+        section { padding: 100px 10%; }
+        h2 { font-family: 'Playfair Display', serif; font-size: 2.5rem; margin-bottom: 50px; border-bottom: 2px solid var(--accent); display: inline-block; padding-bottom: 10px; }
+
+        /* Services Grid */
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 40px; }
+        .card { padding: 30px; border: 1px solid #eee; transition: 0.3s; }
+        .card:hover { border-color: var(--accent); background: #fafafa; }
+        .card h3 { font-size: 1.2rem; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 15px; color: var(--accent); }
+        .card ul { padding: 0; list-style: none; font-size: 0.9rem; color: #666; }
+        .card li { margin-bottom: 8px; }
+
+        /* Portfolio Placeholder */
+        .portfolio-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+        .project-img { width: 100%; height: 400px; background: #ddd; display: flex; align-items: center; justify-content: center; color: #999; text-transform: uppercase; letter-spacing: 2px; font-size: 0.8rem; }
+
+        /* Contact Footer */
+        footer { background: var(--text); color: white; padding: 80px 10%; text-align: center; }
+        .cta-btn { display: inline-block; padding: 15px 40px; border: 1px solid white; color: white; text-decoration: none; margin-top: 30px; letter-spacing: 2px; transition: 0.3s; }
+        .cta-btn:hover { background: white; color: var(--text); }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">NAME</div>
+        <div class="nav-links">
+            <a href="#services">Services</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <p>Interior & Exterior Expert</p>
+        <h1>Mastering the art <br>of the curated space.</h1>
+    </header>
+
+    <section id="services">
+        <h2>Expertise</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Interior</h3>
+                <ul>
+                    <li>Concept & Mood Design</li>
+                    <li>Space Planning</li>
+                    <li>Bespoke Styling</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Exterior</h3>
+                <ul>
+                    <li>Facade Elevation</li>
+                    <li>Hardscaping</li>
+                    <li>Landscape Curation</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Consultancy</h3>
+                <ul>
+                    <li>Material Selection</li>
+                    <li>On-site Supervision</li>
+                    <li>Turnkey Execution</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" style="background: #fdfdfd;">
+        <h2>Selected Works</h2>
+        <div class="portfolio-grid">
+            <div class="project-img">Interior Project 01</div>
+            <div class="project-img">Exterior Project 02</div>
+            <div class="project-img">Interior Project 03</div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <h2>Let's Collaborate</h2>
+        <p>Ready to bring your vision to life? Get in touch today.</p>
+        <a href="mailto:contact@nameexpert.com" class="cta-btn">Book a Consultation</a>
+        <div style="margin-top: 50px; font-size: 0.7rem; opacity: 0.5; letter-spacing: 2px;">
+            © 2026 NAME INTERIOR EXPERT. ALL RIGHTS RESERVED.
+        </div>
+    </footer>
+
+</body>
+</html>
